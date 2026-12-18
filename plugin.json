@@ -1,0 +1,17 @@
+{
+  "name": "dat-pdf-table-data-reconciliation",
+  "displayName": "Extracting and Reconciling Financial Tables from PDFs vs Spreadsheets (Trích xuất và đối soát bảng tài chính từ PDF với bảng tính Excel/CSV)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dat-pdf-table-data-reconciliation",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Extracting and Reconciling Financial Tables from PDFs vs Spreadsheets | Trích xuất và đối soát bảng tài chính từ PDF với bảng tính Excel/CSV - Trích xuất dữ liệu dạng bảng từ hóa đơn",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dat-pdf-table-data-reconciliation (Trích xuất và đối soát bảng tài chính từ PDF với bảng tính Excel/CSV) to my current task",
+    "Validate inputs and checklist for dat-pdf-table-data-reconciliation"
+  ]
+}
